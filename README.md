@@ -146,5 +146,8 @@ home.html
 
 <img width="1915" height="977" alt="image" src="https://github.com/user-attachments/assets/ff890c2c-5f92-44d6-9304-d0e7449c7c2d" />
 
+<img width="1522" height="371" alt="image" src="https://github.com/user-attachments/assets/7ca1cec0-b8cf-419f-a1f6-9c85db3ed1cd" />
+
+
 # RESULT
 Thus the program for creating a database using ORM hass been executed successfully
